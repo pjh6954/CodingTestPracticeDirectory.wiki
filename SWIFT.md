@@ -18,4 +18,4 @@
  - [1](https://m.blog.naver.com/PostView.naver?blogId=scw0531&logNo=221683538588&proxyReferer=https:%2F%2Fwww.google.com%2F)
 
 * PlayGround Error 관련 해결 링크
- - [1](https://stackoverflow.com/questions/39978092/xcode-playground-gets-stuck-on-running-playground-or-launching-simulator-and)
+ - [Xcode playground gets stuck on 'Running playground' or 'Launching simulator' and won't run the code, what to do?](https://stackoverflow.com/questions/39978092/xcode-playground-gets-stuck-on-running-playground-or-launching-simulator-and)
