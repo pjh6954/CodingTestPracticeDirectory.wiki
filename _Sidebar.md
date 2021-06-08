@@ -2,6 +2,7 @@
  - [Home](https://github.com/pjh6954/CodingTestPracticeDirectory/wiki)
 # Study List
 ## [iOS](https://github.com/pjh6954/CodingTestPracticeDirectory/wiki/iOS)
+<details>
 <summary>Detail</summary>
 <p>
 
