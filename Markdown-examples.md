@@ -1,4 +1,5 @@
 ## drop down text menu
+
 <details>
 <summary>How do I dropdown?</summary>
 <br>
@@ -27,4 +28,20 @@ Well, you asked for it!
 Well, you asked for it!
 </details>
 ```
+</details>
+
+or,
+
+### collapsible markdown?
+
+<details><summary>CLICK ME</summary>
+<p>
+
+#### yes, even hidden code blocks!
+
+```python
+print("hello world!")
+```
+
+</p>
 </details>
