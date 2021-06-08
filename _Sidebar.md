@@ -3,7 +3,7 @@
 # Study List
 ## [iOS](https://github.com/pjh6954/CodingTestPracticeDirectory/wiki/iOS)
 <details>
-<summary><a href="https://github.com/pjh6954/CodingTestPracticeDirectory/wiki/iOS">iOS</a></summary>
+<summary>Detail</summary>
 <br>
 <ul>
   <li>
